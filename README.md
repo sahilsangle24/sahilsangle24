@@ -61,16 +61,4 @@
 
 ---
 
-## 🔥 GitHub Contribution Streak
 
-<img src="https://streak-stats.demolab.com?user=sahilsangle24&theme=dark&hide_border=true" width="500"/>
-
----
-
-<div align="center">
-
-### 💬 Let's Connect and Build Something Amazing!
-
-⭐ From [Sahil Sangale](https://github.com/sahilsangle24)
-
-</div>
