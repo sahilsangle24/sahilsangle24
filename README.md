@@ -3,11 +3,11 @@
 
 # 👋 Hi, I'm Sahil Sangale
 
-### Java Full Stack Developer | B.E. Information Technology
+### Full Stack Developer | B.E. Information Technology  | Mumbai University
 
 💻 Passionate about Java Development and Building Real-World Applications
 
-📍 Nashik, Maharashtra, India
+📍 Mumbai, Maharashtra, India
 
 </div>
 
@@ -17,7 +17,7 @@
 
 - 🎓 B.E. Information Technology Graduate
 - ☕ Interested in Java Full Stack Development
-- 💻 Working with Core Java, OOP, JDBC, Servlets and React.js
+- 💻 Working with Java • JavaScript • C • Python • HTML5 • CSS3 • Bootstrap • React.js • Core Java • OOP • JDBC • Servlets • JSP • MVC • Spring Boot (Project   Exposure) • MySQL • Oracle SQL • DBMS • DSA • Git • GitHub • Eclipse • VS Code • Apache Tomcat • Postman • Maven  • GitHub Copilot • Cursor • Claude
 - 🗄️ Familiar with MySQL and Oracle Database
 - 🚀 Building real-world full-stack applications
 - 🌱 Continuously learning new technologies and improving problem-solving skills
