@@ -13,20 +13,6 @@
 
 ---
 
-## 👨‍💻 About Me
-
-- 🎓 B.E. Information Technology Graduate
-- ☕ Interested in  Full Stack Development
-- 💻 Skilled in Java, JavaScript, C++, HTML5, CSS3, Bootstrap and React.js
-- 🔧 Working with Core Java, OOP, JDBC, Servlets, JSP and MVC Architecture
-- 🗄️ Familiar with MySQL and Oracle SQL
-- 🛠️ Experienced with Git, GitHub, Eclipse, VS Code, Apache Tomcat, Postman and Maven
-- 🤖 Exploring AI-powered development tools like GitHub Copilot, Cursor and Claude
-- 🚀 Building real-world full-stack applications
-- 🌱 Continuously learning new technologies and improving problem-solving skills
-
----
-
 ## 🌐 Socials
 
 <p align="left">
@@ -96,12 +82,4 @@
 
 </div>
 
----
 
-<div align="center">
-
-### 💙 Thanks for visiting my profile!
-
-⭐ Feel free to explore my repositories and connect with me.
-
-</div>
