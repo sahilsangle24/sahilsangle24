@@ -17,7 +17,7 @@
 
 - 🎓 B.E. Information Technology Graduate
 - ☕ Interested in  Full Stack Development
-- 💻 Skilled in Java, JavaScript, C, Python, HTML5, CSS3, Bootstrap and React.js
+- 💻 Skilled in Java, JavaScript, C++, HTML5, CSS3, Bootstrap and React.js
 - 🔧 Working with Core Java, OOP, JDBC, Servlets, JSP and MVC Architecture
 - 🗄️ Familiar with MySQL and Oracle SQL
 - 🛠️ Experienced with Git, GitHub, Eclipse, VS Code, Apache Tomcat, Postman and Maven
@@ -45,7 +45,7 @@
 ### Programming Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![C++](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 
 ### Frontend Development
