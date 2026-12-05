@@ -54,16 +54,4 @@
 ![Postman](https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Maven](https://img.shields.io/badge/MAVEN-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
----
-
-## 📊 GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=sahilsangle24&show_icons=true&theme=dark&hide_border=true" width="500"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahilsangle24&layout=compact&theme=dark&hide_border=true" width="350"/>
-
----
-
 
